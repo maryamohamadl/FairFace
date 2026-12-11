@@ -1,0 +1,11 @@
+Artifact,Exists,Relative Path,Size MB
+Notebook,True,notebook/FairFace_MultiTask_Project.ipynb,9.707480430603027
+DINOv2 baseline checkpoint,True,checkpoints/dinov2_baseline_best_model.pt,2.3693742752075195
+DINOv2 weighted checkpoint,True,checkpoints/dinov2_weighted_best_model.pt,2.3889665603637695
+SigLIP baseline checkpoint,True,checkpoints/siglip_baseline_best_model.pt,2.3862199783325195
+Editable report,True,report/FairFace_Project_Report.docx,1.5360641479492188
+PDF report,True,report/FairFace_Project_Report.pdf,1.4748239517211914
+Final comparison,True,results/final_comparison/final_test_encoder_comparison.csv,0.0014390945434570312
+Final summary,True,results/final_comparison/final_project_summary.json,0.0025615692138671875
+Environment summary,True,environment/environment_summary.json,0.0006532669067382812
+README,True,README.md,0.0019407272338867188
